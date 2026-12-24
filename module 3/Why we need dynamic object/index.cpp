@@ -15,9 +15,9 @@ class student{
 };
 
 student* fun(){
-    student siam(006, 12, 3.23);
-    student *p = &siam;
-    return p;
+    student* siam = new student(006, 12, 3.23);
+    // student *p = &siam;
+    return siam;
 }
 
 int main(){
